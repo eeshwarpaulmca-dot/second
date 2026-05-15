@@ -33,10 +33,7 @@ namespace ConsoleApp3
             }
         }
 
-        public interface IA : Department, Salary
-        {
-            void Print();
-        }
+       
 
 
     }
